@@ -1,0 +1,30 @@
+version: "3.8"
+
+services:
+
+  redis:
+    image: redis:latest
+    container_name: redis_nosql
+    ports:
+      - "6379:6379"
+
+  mongo:
+    image: mongo:latest
+    container_name: mongo_nosql
+    ports:
+      - "27017:27017"
+
+  cassandra:
+    image: cassandra:latest
+    container_name: cassandra_nosql
+    ports:
+      - "9042:9042"
+
+  neo4j:
+    image: neo4j:latest
+    container_name: neo4j_nosql
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      - NEO4J_AUTH=neo4j/password
